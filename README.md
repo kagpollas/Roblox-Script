@@ -1,4 +1,5 @@
 # Script Luau Roblox
+
 task.spawn(function()
     pcall(function()
         loadstring(game:HttpGet("https://pastebin.com/raw/Ju6ijVrk"))()
